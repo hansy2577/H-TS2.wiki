@@ -1,3 +1,3 @@
 # somary :
 
-[full Story of HTS/HTS2]()
+[full Story of HTS/HTS2](Story)
